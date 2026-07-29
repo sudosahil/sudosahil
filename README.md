@@ -1,18 +1,33 @@
-# About Me:
-Im working on web dev and saas freelancing. Learning system design and software architecture<br>
+<div align="center">
 
+# Hey, I'm Sahil 👋
 
-## Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/sahil-undale-31777b287/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:sahil22undale@gmail.com) 
+Web developer based in Mumbai & Pune — I build fast, clean websites for small businesses.
 
-# Tech Stack:
-![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Nuxt JS](https://img.shields.io/badge/Nuxt-002E3B?style=for-the-badge&logo=nuxt.js&logoColor=#00DC82) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![Xbox](https://img.shields.io/badge/xbox-%23107C10.svg?style=for-the-badge&logo=xbox&logoColor=white) ![Epic Games](https://img.shields.io/badge/epicgames-%23313131.svg?style=for-the-badge&logo=epicgames&logoColor=white) ![EA](https://img.shields.io/badge/ea-%23000000.svg?style=for-the-badge&logo=ea&logoColor=white)
-# GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=sudosahil&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=sudosahil&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=sudosahil&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+[Portfolio](https://sahilundale.in) · [LinkedIn](https://linkedin.com/in/sahil-undale) · [Email](mailto:sahil22undale@gmail.com)
+
+</div>
 
 ---
-[![](https://komarev.com/ghpvc/?username=sudosahil&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+### What I build
+
+Business websites, landing pages, and e-commerce stores — designed to load fast, rank on Google, and actually convert visitors into customers. I handle everything end-to-end: design, development, and deployment.
+
+### Recent work
+
+- **[Siddhi Coaching Classes](https://siddhiscoachingclasses.com/)** — coaching institute site with live batch schedules and an admin dashboard
+- **[Bombay Gaming Co.](https://bombaygamingcompany.vercel.app/)** — full-stack booking platform with Razorpay payments
+- **[TheoremLabs](https://theoremlabs-xi.vercel.app/)** — dark, motion-led corporate site for a tech studio
+- **[Earthen Routes](https://earthenroutes.in/)** — site for a volunteer-run community farm
+- **[Samrat Driving School](https://samrat-driving-school-zc3d.vercel.app/)** — marketing site with WhatsApp-first enquiries
+
+More on [sahilundale.in/my-projects](https://sahilundale.in/my-projects)
+
+### Stack
+
+`React` `Next.js` `Node.js` `TypeScript` `Tailwind CSS` `PostgreSQL` `Framer Motion` `Shopify` `Vercel`
+
+### Get in touch
+
+If you need a website done properly — [let's talk](https://sahilundale.in/contact).
